@@ -1,0 +1,1327 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-29T15:54:03+00:00",
+  "deployments": [
+    {
+      "slug": "aave-v3",
+      "chain": "Ethereum",
+      "anchor": "0x2f39d218133afab8f2b819b1066c7e434ad94e9e",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Ethereum.sol",
+      "payloads": "0xdabad81af85554e9ae636395611c58f7ec1aaec5",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Ethereum.sol",
+      "chainId": 1,
+      "explorer": "https://eth.blockscout.com",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "e5416052b67aa0475bffe5707510a1981ffcc131d9b49066d51f6e25eb6c5c9f",
+      "anchorSourceMatch": "exact_match",
+      "block": 26521939,
+      "blockHash": "0x03d5fba69ae82f9a97fe2f14c5ff186e80a5e223a1c1f98a2c3afb261a245266",
+      "observedAt": "2026-11-29T15:53:59+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "MegaETH",
+      "anchor": "0x46dcd5f4600319b02649fd76b55aa6c1035ca478",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3MegaEth.sol",
+      "payloads": "0x80e11cb895a23c901a990239e5534054c66476b5",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3MegaEth.sol",
+      "chainId": 4326,
+      "explorer": "https://megaeth.blockscout.com",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0xe2e8badc5d50f8a6188577b89f50701cde2d4e19",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0xe2e8badc5d50f8a6188577b89f50701cde2d4e19",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "924b787ad47010c60ca6ab636a04ba076ef5125af334cea9bb4399c32c820e62",
+      "anchorSourceMatch": "unconfirmed",
+      "block": 33170632,
+      "blockHash": "0x1711b6eae949147fb04e12941a2ad57b6e272e74f890a92746c68342cdce22e1",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Base",
+      "anchor": "0xe20fcbdbffc4dd138ce8b2e6fbb6cb49777ad64d",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Base.sol",
+      "payloads": "0x2dc219e716793fb4b21548c0f009ba3af753ab01",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Base.sol",
+      "chainId": 8453,
+      "explorer": "https://base.blockscout.com",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x9390b1735def18560c509e2d0bc090e9d6ba257a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x9390b1735def18560c509e2d0bc090e9d6ba257a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "9b372ce9de4e0c51e00bc4e470858266f1ac65563013640dfe76a33470e022e5",
+      "anchorSourceMatch": "exact_match",
+      "block": 63886341,
+      "blockHash": "0xafb75987f7aa5bb941e46f0ca15d7ae0c1cf38af07858ae318b4987b1ab24d0f",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "Robinhood Chain",
+      "anchor": "0x9d53d5e3bd5e8d4cbfa6db1ca238aea02e651010",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 4663,
+      "explorer": "https://robinhoodchain.blockscout.com",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0x060595638692de6ccd47ca04094f1772d3d39728",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        }
+      ],
+      "anchorCodeSha256": "49a0d9bf03de19d7dad859819e7f8986b3329b3ee7c75da1b516661583ed7a76",
+      "anchorSourceMatch": "match",
+      "block": 125855046,
+      "blockHash": "0x32150ee9e0d372dd191e580036381fdb14b4fa2b8c2f92569ab827304185d2ab",
+      "observedAt": "2026-11-29T15:54:02+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "Base",
+      "anchor": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 8453,
+      "explorer": "https://base.blockscout.com",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0xcba28b38103307ec8da98377fff9816c164f9afa",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        }
+      ],
+      "anchorCodeSha256": "629bbc7ddbf2ee69170f5b962ef3e0fa73147ef070655cf12074bacccdf3064b",
+      "anchorSourceMatch": "match",
+      "block": 63886341,
+      "blockHash": "0xafb75987f7aa5bb941e46f0ca15d7ae0c1cf38af07858ae318b4987b1ab24d0f",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "MegaETH",
+      "anchor": "0x18120312a7cf44dcfec6dce5632a431579ed9100",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 4326,
+      "explorer": "https://megaeth.blockscout.com",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0x7580c71e3cdd3f8db4733543a27af3aa537ed0fd",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        }
+      ],
+      "anchorCodeSha256": "c42ffea56ab3ee2b5c3340961839610eb49a22deb0a30db0236d1f129078ca20",
+      "anchorSourceMatch": "unconfirmed",
+      "block": 33170632,
+      "blockHash": "0x1711b6eae949147fb04e12941a2ad57b6e272e74f890a92746c68342cdce22e1",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "lighter-robinhood-perps",
+      "chain": "Robinhood Chain",
+      "anchor": "0x94bab9693ba2f6358507effcbd372b0660afff9d",
+      "source": "https://docs.robinhood.com/chain/lighter-domains/",
+      "chainId": 4663,
+      "explorer": "https://robinhoodchain.blockscout.com",
+      "roles": [
+        {
+          "label": "Settlement gatekeeper master",
+          "gatekeeper": "0x43cff77cd060a155dce5deb12b93b875f69f2716",
+          "controller": "0x8caf9ff9392f39e87cbc65a130c026caacd321ef",
+          "kind": "Contract",
+          "threshold": 3,
+          "owners": 5
+        }
+      ],
+      "anchorCodeSha256": "2cc5df6d443e97bbb810d03b149a473088952cc3cc6e068c0ac767724b6014d7",
+      "anchorSourceMatch": "unconfirmed",
+      "implementation": {
+        "address": "0x998ecf039eb110b72f5f6c1ea31c2fa41a458faa",
+        "codeSha256": "b147bf928682b2afc2dfb37fc730569630a96cd1d91e44240c2d96c2abe8f2ae",
+        "sourceMatch": "unconfirmed"
+      },
+      "block": 125855046,
+      "blockHash": "0x32150ee9e0d372dd191e580036381fdb14b4fa2b8c2f92569ab827304185d2ab",
+      "observedAt": "2026-11-29T15:54:02+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "Ethereum",
+      "anchor": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 1,
+      "explorer": "https://eth.blockscout.com",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0xcba28b38103307ec8da98377fff9816c164f9afa",
+          "kind": "Contract",
+          "threshold": 6,
+          "owners": 10
+        }
+      ],
+      "anchorCodeSha256": "fd5aa16eea01735e0e33e51e913a27f7d5ed998adc0cec2bf1f9ea368d9e1bdf",
+      "anchorSourceMatch": "exact_match",
+      "block": 26521939,
+      "blockHash": "0x03d5fba69ae82f9a97fe2f14c5ff186e80a5e223a1c1f98a2c3afb261a245266",
+      "observedAt": "2026-11-29T15:53:59+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "Arbitrum",
+      "anchor": "0x6c247b1f6182318877311737bac0844baa518f5e",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 42161,
+      "explorer": "https://arbiscan.io",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0xfd358f49678bd408fbce0cf6bb9dfa5857d5d9b2",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        }
+      ],
+      "anchorCodeSha256": "7e663bcea2e854c43865688a656f416256cb4faa5acb65b792da958d8a3ec378",
+      "anchorSourceMatch": "match",
+      "block": 528596903,
+      "blockHash": "0x049a48933adc00ec9fadb876043c8062664b521baf28e33eb3e121fce79ed1a6",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "Optimism",
+      "anchor": "0xce95afbb8ea029495c66020883f87aae8864af92",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 10,
+      "explorer": "https://optimistic.etherscan.io",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0xd1b93516f8809876f41a70011bc680de9f8e6b44",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        }
+      ],
+      "anchorCodeSha256": "9bd09db9e58c562ac5c72c9df2aeb2419f2036ca1962e9e1e98bc027036f34e9",
+      "anchorSourceMatch": "match",
+      "block": 160184433,
+      "blockHash": "0xeafda830aea22b257c68f110b7dcda27971016c281bbaaa1c32f73edad77e750",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "Unichain",
+      "anchor": "0x8f5ae9cddb9f68de460c77730b018ae7e04a140a",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 130,
+      "explorer": "https://uniscan.xyz",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0xee2ef0382f1023033c8c7b28cc8a7c67278eb372",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        }
+      ],
+      "anchorCodeSha256": "93eb65873e9c365a8ff16a0e9a202cc034a133e46d27cd833115253359b45f17",
+      "anchorSourceMatch": "match",
+      "block": 65219284,
+      "blockHash": "0x9f55cf5679dabe99c9718ce2e4e0927fb5eee2f74319eada7b51ea585fcce583",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "Polygon",
+      "anchor": "0x1bf0c2541f820e775182832f06c0b7fc27a25f67",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 137,
+      "explorer": "https://polygonscan.com",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0x92000ef1ca6bd2e02398320d8913c36b32bdaaa4",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        }
+      ],
+      "anchorCodeSha256": "70fbac4ceeba9a48bd48a022790ed16133219a89ad3d5cfb2beb58759aeea5ba",
+      "anchorSourceMatch": "match",
+      "block": 98174775,
+      "blockHash": "0x57347425b943b9d9c22f78c758e43330eb1203d1d9fbb41ba31e1bfa666db5e3",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Ethereum",
+      "anchor": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 1,
+      "explorer": "https://eth.blockscout.com",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0xf2371551fe3937db7c750f4dfabe5c2fffdcbf5a",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "fd5e0ec0633afeb92b2f6b6cac36e13a9732bd1914f8158a78f127d51d54a572",
+      "anchorSourceMatch": "match",
+      "block": 26521939,
+      "blockHash": "0x03d5fba69ae82f9a97fe2f14c5ff186e80a5e223a1c1f98a2c3afb261a245266",
+      "observedAt": "2026-11-29T15:53:59+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Arbitrum",
+      "anchor": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 42161,
+      "explorer": "https://arbiscan.io",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0xff7ad5da31fecdc678796c88b05926db896b0699",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "fd5e0ec0633afeb92b2f6b6cac36e13a9732bd1914f8158a78f127d51d54a572",
+      "anchorSourceMatch": "match",
+      "block": 528596905,
+      "blockHash": "0x0535c6cb7fd51ba06dec984038ca28713ba6f274bca70fe468ce56cec6db9305",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Polygon",
+      "anchor": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 137,
+      "explorer": "https://polygonscan.com",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0x3f07f08b45912dcd6691c5b9412975d5113b2910",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "fd5e0ec0633afeb92b2f6b6cac36e13a9732bd1914f8158a78f127d51d54a572",
+      "anchorSourceMatch": "match",
+      "block": 98174775,
+      "blockHash": "0x57347425b943b9d9c22f78c758e43330eb1203d1d9fbb41ba31e1bfa666db5e3",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Optimism",
+      "anchor": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 10,
+      "explorer": "https://optimistic.etherscan.io",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0xec23cf5a1db3dcc6595385d28b2a4d9b52503be4",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "fd5e0ec0633afeb92b2f6b6cac36e13a9732bd1914f8158a78f127d51d54a572",
+      "anchorSourceMatch": "match",
+      "block": 160184433,
+      "blockHash": "0xeafda830aea22b257c68f110b7dcda27971016c281bbaaa1c32f73edad77e750",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Base",
+      "anchor": "0x33128a8fc17869897dce68ed026d694621f6fdfd",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 8453,
+      "explorer": "https://base.blockscout.com",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0xabea76658b205696d49b5f91b2a03536cb8a3be1",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "8545609892cc8d7d608dd4420ee110ab98448730570824fb029228e33846d28c",
+      "anchorSourceMatch": "match",
+      "block": 63886344,
+      "blockHash": "0x1de0408ed2777af95c06a82b778fc1f2fa1e324064173ae3e074c34d192d9e56",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Unichain",
+      "anchor": "0x1f98400000000000000000000000000000000003",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 130,
+      "explorer": "https://uniscan.xyz",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0x2bad8182c09f50c8318d769245bea52c32be46cd",
+          "kind": "No runtime code"
+        }
+      ],
+      "anchorCodeSha256": "6347d82070305b172467b4ccf8cbcff917742259cd7cae78a7d621a7273b88e3",
+      "anchorSourceMatch": "match",
+      "block": 65219284,
+      "blockHash": "0x9f55cf5679dabe99c9718ce2e4e0927fb5eee2f74319eada7b51ea585fcce583",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Robinhood Chain",
+      "anchor": "0x1f7d7550b1b028f7571e69a784071f0205fd2efa",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 4663,
+      "explorer": "https://robinhoodchain.blockscout.com",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0x05c420bc4823e039aa4da645edde743486daaa25",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "6c41051606215dd79309b298d5395b8e4e4acb155516920b52051c230ee125cf",
+      "anchorSourceMatch": "match",
+      "block": 125855056,
+      "blockHash": "0x833c2fbaf1d1abd9961e7f0be569bf32c7c7787c906f279d26a094f218196bcb",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Arbitrum",
+      "anchor": "0xa97684ead0e402dc232d5a977953df7ecbab3cdb",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Arbitrum.sol",
+      "payloads": "0x89644ca1bb8064760312ae4f03ea41b05da3637c",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Arbitrum.sol",
+      "chainId": 42161,
+      "explorer": "https://arbiscan.io",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0xff1137243698caa18ee364cc966cf0e02a4e6327",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0xff1137243698caa18ee364cc966cf0e02a4e6327",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "db390744f7a018b432019a61c995c4931d9c5e5f4e71ae5d06214f160a4906fc",
+      "anchorSourceMatch": "exact_match",
+      "block": 528596905,
+      "blockHash": "0x0535c6cb7fd51ba06dec984038ca28713ba6f274bca70fe468ce56cec6db9305",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Optimism",
+      "anchor": "0xa97684ead0e402dc232d5a977953df7ecbab3cdb",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Optimism.sol",
+      "payloads": "0x0e1a3af1f9cc76a62ed31ededca291e63632e7c4",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Optimism.sol",
+      "chainId": 10,
+      "explorer": "https://optimistic.etherscan.io",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x746c675dab49bcd5bb9dc85161f2d7eb435009bf",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x746c675dab49bcd5bb9dc85161f2d7eb435009bf",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "db390744f7a018b432019a61c995c4931d9c5e5f4e71ae5d06214f160a4906fc",
+      "anchorSourceMatch": "exact_match",
+      "block": 160184433,
+      "blockHash": "0xeafda830aea22b257c68f110b7dcda27971016c281bbaaa1c32f73edad77e750",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Polygon",
+      "anchor": "0xa97684ead0e402dc232d5a977953df7ecbab3cdb",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Polygon.sol",
+      "payloads": "0x401b5d0294e23637c18fcc38b1bca814cda2637c",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Polygon.sol",
+      "chainId": 137,
+      "explorer": "https://polygonscan.com",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0xdf7d0e6454db638881302729f5ba99936eaab233",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0xdf7d0e6454db638881302729f5ba99936eaab233",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "db390744f7a018b432019a61c995c4931d9c5e5f4e71ae5d06214f160a4906fc",
+      "anchorSourceMatch": "exact_match",
+      "block": 98174775,
+      "blockHash": "0x57347425b943b9d9c22f78c758e43330eb1203d1d9fbb41ba31e1bfa666db5e3",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Avalanche",
+      "anchor": "0xa97684ead0e402dc232d5a977953df7ecbab3cdb",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Avalanche.sol",
+      "payloads": "0x1140cb7cafacc745771c2ea31e7b5c653c5d0b80",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Avalanche.sol",
+      "chainId": 43114,
+      "explorer": "https://snowtrace.io",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x3c06dce358add17aaf230f2234bccc4afd50d090",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x3c06dce358add17aaf230f2234bccc4afd50d090",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "db390744f7a018b432019a61c995c4931d9c5e5f4e71ae5d06214f160a4906fc",
+      "anchorSourceMatch": "exact_match",
+      "block": 101728978,
+      "blockHash": "0x27b652beb6b37cd82f805d64724525006b612d5457cde578f907749e23a8ae00",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Avalanche",
+      "anchor": "0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 43114,
+      "explorer": "https://snowtrace.io",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0x47eb0cf11a1626462da3c830bcde64c3f582b5a6",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "8e2e7189ed878d23159e2f650684b91220a4a69e433c59cf298653302b813b1b",
+      "anchorSourceMatch": "match",
+      "block": 101728978,
+      "blockHash": "0x27b652beb6b37cd82f805d64724525006b612d5457cde578f907749e23a8ae00",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Binance",
+      "anchor": "0xff75b6da14ffbbfd355daf7a2731456b3562ba6d",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3BNB.sol",
+      "payloads": "0xe5ef2dd06755a97e975f7e282f828224f2c3e627",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3BNB.sol",
+      "chainId": 56,
+      "explorer": "https://bscscan.com",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x9390b1735def18560c509e2d0bc090e9d6ba257a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x9390b1735def18560c509e2d0bc090e9d6ba257a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "ac3eaf77f5762af9dc65d9fb0cd87305c5b9d45b26e5ef9e3c7b6efb343c0f02",
+      "anchorSourceMatch": "exact_match",
+      "block": 136449884,
+      "blockHash": "0x6fc9aef1f6e0b139a2ddae29439572c7da7bc44dd8f5a7059fe9fd5bed3e13f5",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Binance",
+      "anchor": "0xdb1d10011ad0ff90774d0c6bb92e5c5c8b4461f7",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 56,
+      "explorer": "https://bscscan.com",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0x3f07f08b45912dcd6691c5b9412975d5113b2910",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "bbd3f2a2be939d98d8275c85d8375c359a8558062b5468527c51d8173afd76b9",
+      "anchorSourceMatch": "match",
+      "block": 136449884,
+      "blockHash": "0x6fc9aef1f6e0b139a2ddae29439572c7da7bc44dd8f5a7059fe9fd5bed3e13f5",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "xDai",
+      "anchor": "0x36616cf17557639614c1cddb356b1b83fc0b2132",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Gnosis.sol",
+      "payloads": "0x9a1f491b86d09fc1484b5fab10041b189b60756b",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Gnosis.sol",
+      "chainId": 100,
+      "explorer": "https://gnosisscan.io",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x1df462e2712496373a347f8ad10802a5e95f053d",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x1df462e2712496373a347f8ad10802a5e95f053d",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "ac3eaf77f5762af9dc65d9fb0cd87305c5b9d45b26e5ef9e3c7b6efb343c0f02",
+      "anchorSourceMatch": "exact_match",
+      "block": 49532218,
+      "blockHash": "0x555e9148d73092c40fe2aeefcbc1e3158edf94ab405d13c24fbd8987373a7947",
+      "observedAt": "2026-11-29T15:54:00+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Linea",
+      "anchor": "0x89502c3731f69ddc95b65753708a07f8cd0373f4",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Linea.sol",
+      "payloads": "0x3bce23a1363728091bc57a58a226cf2940c2e074",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Linea.sol",
+      "chainId": 59144,
+      "explorer": "https://lineascan.build",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x8c2d95fe7aeb57b86961f3abb296a54f0adb7f88",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x8c2d95fe7aeb57b86961f3abb296a54f0adb7f88",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "bc94c67488376d2400dbbeaf440e304009da2527de1c91cff86ec24f1eeee958",
+      "anchorSourceMatch": "unconfirmed",
+      "block": 32743022,
+      "blockHash": "0x2a4b0a4aaea5989b82dc2489949ca8851405574bb09177930c342d99764f7497",
+      "observedAt": "2026-11-29T15:54:01+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Linea",
+      "anchor": "0x31fafd4889fa1269f7a13a66ee0fb458f27d72a9",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 59144,
+      "explorer": "https://lineascan.build",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0x581f86da293a1d5cd087a10e7227a75d2d2201a8",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "15bfcb241e875aa80dcd139a315c10f7db3e8b1ef4b2be5dea04b2d6d72a55af",
+      "anchorSourceMatch": "match",
+      "block": 32743022,
+      "blockHash": "0x2a4b0a4aaea5989b82dc2489949ca8851405574bb09177930c342d99764f7497",
+      "observedAt": "2026-11-29T15:54:01+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Sonic",
+      "anchor": "0x5c2e738f6e27bce0f7558051bf90605dd6176900",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Sonic.sol",
+      "payloads": "0x0846c28dd54dea4fd7fb31bcc5eb81673d68c695",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Sonic.sol",
+      "chainId": 146,
+      "explorer": "https://sonicscan.org",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x7b62461a3570c6ac8a9f8330421576e417b71ee7",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x7b62461a3570c6ac8a9f8330421576e417b71ee7",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "103c63ca62eee340af5b6e8068be0d2e1df2091ec83a190547d63a8d3699c39d",
+      "anchorSourceMatch": "unconfirmed",
+      "block": 83289547,
+      "blockHash": "0x8b3bdd5513d0c09c8162601c2be94070812577bb8199538392509987718db7e3",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Mantle",
+      "anchor": "0xba50cd2a20f6da35d788639e581bca8d0b5d4d5f",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Mantle.sol",
+      "payloads": "0xf089f77173a3009a98c45f49d547bf714a7b1e01",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Mantle.sol",
+      "chainId": 5000,
+      "explorer": "https://mantlescan.xyz",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x70884634d0098782592111a2a6b8d223be31cb7b",
+          "kind": "Contract"
+        },
+        {
+          "label": "ACL administrator",
+          "incomplete": true
+        }
+      ],
+      "anchorCodeSha256": "924b787ad47010c60ca6ab636a04ba076ef5125af334cea9bb4399c32c820e62",
+      "anchorSourceMatch": "unconfirmed",
+      "block": 103918666,
+      "blockHash": "0x5db12c9e2deacf1223a88079265da9804b788e0f59e422476351b137f0db05dc",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Plasma",
+      "anchor": "0x061d8e131f26512348ee5fa42e2df1ba9d6505e9",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Plasma.sol",
+      "payloads": "0xe76eb348e65ef163d85ce282125ff5a7f5712a1d",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Plasma.sol",
+      "chainId": 9745,
+      "explorer": "https://plasmascan.to",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x47aadaae1f05c978e6abb7568d11b7f6e0fc4d6a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x47aadaae1f05c978e6abb7568d11b7f6e0fc4d6a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "924b787ad47010c60ca6ab636a04ba076ef5125af334cea9bb4399c32c820e62",
+      "anchorSourceMatch": "unconfirmed",
+      "block": 38992009,
+      "blockHash": "0xf9481f78142e40f1eb485828925f8393be22963904ebbef9a37ae276a761845d",
+      "observedAt": "2026-11-29T15:54:05+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Celo",
+      "anchor": "0x9f7cf9417d5251c59fe94fb9147feee1aad9cea5",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Celo.sol",
+      "payloads": "0xe48e10834c04e394a04bf22a565d063d40b9fa42",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Celo.sol",
+      "chainId": 42220,
+      "explorer": "https://celoscan.io",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0x1df462e2712496373a347f8ad10802a5e95f053d",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0x1df462e2712496373a347f8ad10802a5e95f053d",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "ae1508f77fb20a32f53289c7d80294a5483056da450a9844aba069240bdb15d9",
+      "anchorSourceMatch": "match",
+      "block": 84066885,
+      "blockHash": "0xe6dce9084a4fc2d00d16730658c066ef0f47d47510dec780cf9e413ede23afce",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "uniswap-v3",
+      "chain": "Celo",
+      "anchor": "0xafe208a311b21f13ef87e33a90049fc17a7acdec",
+      "source": "https://github.com/Uniswap/sdks/blob/74827a8ad193277ffe42a31635fd77a53f48ae71/sdks/sdk-core/src/addresses.ts",
+      "chainId": 42220,
+      "explorer": "https://celoscan.io",
+      "roles": [
+        {
+          "label": "Factory owner",
+          "controller": "0xb9952c01830306ea2faae1505f6539bd260bfc48",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "8cca55a070bcae7ba3e508676cb65850127ab31e6b1d9c30752c16fe429913a5",
+      "anchorSourceMatch": "match",
+      "block": 84066885,
+      "blockHash": "0xe6dce9084a4fc2d00d16730658c066ef0f47d47510dec780cf9e413ede23afce",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "morpho-blue",
+      "chain": "Celo",
+      "anchor": "0xd24ecdd8c1e0e57a4e26b1a7bbeaa3e95466a569",
+      "source": "https://raw.githubusercontent.com/morpho-org/sdks/c9d13f208579389f6b8ae1cb20116dfe33209b8e/packages/morpho-ts/src/addresses.ts",
+      "chainId": 42220,
+      "explorer": "https://celoscan.io",
+      "roles": [
+        {
+          "label": "Morpho core owner",
+          "controller": "0xf9d3dd7e937795db99726248982bb275e5a732c9",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        }
+      ],
+      "anchorCodeSha256": "2e928fb7d43d5ecfa920a0c73118effcb06562510fcde1b6071a8923926a7fc3",
+      "anchorSourceMatch": "unconfirmed",
+      "block": 84066885,
+      "blockHash": "0xe6dce9084a4fc2d00d16730658c066ef0f47d47510dec780cf9e413ede23afce",
+      "observedAt": "2026-11-29T15:54:03+00:00"
+    },
+    {
+      "slug": "aave-v3",
+      "chain": "Scroll",
+      "anchor": "0x69850d0b276776781c063771b161bd8894bcdd04",
+      "source": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/AaveV3Scroll.sol",
+      "payloads": "0x6b6b41c0f8c223715f712be83cec3c37bbfdc3fe",
+      "governanceSource": "https://raw.githubusercontent.com/aave-dao/aave-address-book/638316332f5dbf5ac7ad16383bcd9b6d7ff6c4bf/src/GovernanceV3Scroll.sol",
+      "chainId": 534352,
+      "explorer": "https://scrollscan.com",
+      "roles": [
+        {
+          "label": "Addresses provider owner",
+          "controller": "0xc1abf87ffadf4908f4ec8dc54a25dcfeabae4a24",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        },
+        {
+          "label": "ACL administrator",
+          "controller": "0xc1abf87ffadf4908f4ec8dc54a25dcfeabae4a24",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "Level 1 payload delay"
+        }
+      ],
+      "anchorCodeSha256": "aade655d23a34b51de324cd233bdbb1d850b1057e4c77348547ee8d8d4292898",
+      "anchorSourceMatch": "unconfirmed",
+      "block": 36070770,
+      "blockHash": "0xb367b78312686b67fefbd58ed53a000c107cd2d097b56eb32de6114bd5ac6529",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Ethereum",
+      "anchor": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+      "scope": "USDC Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/mainnet/usdc/roots.json",
+      "chainId": 1,
+      "explorer": "https://eth.blockscout.com",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0x6d903f6003cca6255d85cca4d3b5e5146dc33925",
+          "kind": "Contract",
+          "delaySeconds": 172800,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0xbbf3f1421d886e9b2c5d716b5192ac998af2012c",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 11
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0x1ec63b5883c3481134fd50d5daebc83ecd2e8779",
+          "controller": "0x6d903f6003cca6255d85cca4d3b5e5146dc33925",
+          "kind": "Contract",
+          "delaySeconds": 172800,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "exact_match",
+      "implementation": {
+        "address": "0x0b07565a8ef48170e15918b251ebd95109b23255",
+        "codeSha256": "c0e132e106da8ce886e1652c98d0fcc99f51b3617acf8edf4eeeab9d7f66cb51",
+        "sourceMatch": "exact_match"
+      },
+      "block": 26521939,
+      "blockHash": "0x03d5fba69ae82f9a97fe2f14c5ff186e80a5e223a1c1f98a2c3afb261a245266",
+      "observedAt": "2026-11-29T15:53:59+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Polygon",
+      "anchor": "0xf25212e676d1f7f89cd72ffee66158f541246445",
+      "scope": "USDC Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/polygon/usdc/roots.json",
+      "chainId": 137,
+      "explorer": "https://polygonscan.com",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0xcc3e7c85bb0ee4f09380e041fee95a0caedd4a02",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0x8ab717cac3cbc4934e63825b88442f5810aaf6e5",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0xd712ace4ca490d4f3e92992ecf3de12251b975f9",
+          "controller": "0xcc3e7c85bb0ee4f09380e041fee95a0caedd4a02",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "exact_match",
+      "implementation": {
+        "address": "0xcb25edf8178d36166564707a15b98862251928af",
+        "codeSha256": "f425ef87ba8849ab61cf0f823a5a9911a75aaf252264650a6b8faa3bf2a28387",
+        "sourceMatch": "exact_match"
+      },
+      "block": 98174776,
+      "blockHash": "0xe6e109cf3db8aa904117d4dd396e41e6ce3112168ea684deef5bfdaf6e7c09c2",
+      "observedAt": "2026-11-29T15:54:05+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Scroll",
+      "anchor": "0xb2f97c1bd3bf02f5e74d13f02e3e26f93d77ce44",
+      "scope": "USDC Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/scroll/usdc/roots.json",
+      "chainId": 534352,
+      "explorer": "https://scrollscan.com",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0xf6013e80e9e6ac211cc031ad1ce98b3aa20b73e4",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0x0747a435b8a60070a7a111d015046d765098e4cc",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0x87a27b91f4130a25e9634d23a5b8e05e342bac50",
+          "controller": "0xf6013e80e9e6ac211cc031ad1ce98b3aa20b73e4",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "unconfirmed",
+      "implementation": {
+        "address": "0x4cbb1ff10d8ec07939052a9104f025dca87e111c",
+        "codeSha256": "82cf72e1794cdc8099e238f305cae6b51584e52087cb89693cf4e0d815e274f9",
+        "sourceMatch": "exact_match"
+      },
+      "block": 36070770,
+      "blockHash": "0xb367b78312686b67fefbd58ed53a000c107cd2d097b56eb32de6114bd5ac6529",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Base",
+      "anchor": "0xb125e6687d4313864e53df431d5425969c15eb2f",
+      "scope": "USDC Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/base/usdc/roots.json",
+      "chainId": 8453,
+      "explorer": "https://base.blockscout.com",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0xcc3e7c85bb0ee4f09380e041fee95a0caedd4a02",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0x3cb4653f3b45f448d9100b118b75a1503281d2ee",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0xbde8f31d2ddda895264e27dd990fab3dc87b372d",
+          "controller": "0xcc3e7c85bb0ee4f09380e041fee95a0caedd4a02",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "exact_match",
+      "implementation": {
+        "address": "0xb6ef22a5d7c3214c767b39213556e11e46ff8f3e",
+        "codeSha256": "1ac3451cae706e370181069535b1b50a0379053e24dca7bb911c5b40372cbc82",
+        "sourceMatch": "exact_match"
+      },
+      "block": 63886352,
+      "blockHash": "0x7166a8931e70764259e7d4eba9fb721ad94b8bed07b4a8012a51ab22ed39fef8",
+      "observedAt": "2026-11-29T15:54:06+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Mantle",
+      "anchor": "0x606174f62cd968d8e684c645080fa694c1d7786e",
+      "scope": "USDE Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/mantle/usde/roots.json",
+      "chainId": 5000,
+      "explorer": "https://mantlescan.xyz",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0x16c7b5c1b10489f4b111af11de2bd607c9728107",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0x2127338f0ff71ecc779dce407d95c7d32f7c5f45",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0xe268b436e75648aa0639e2088fa803fea517a0c7",
+          "controller": "0x16c7b5c1b10489f4b111af11de2bd607c9728107",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "unconfirmed",
+      "implementation": {
+        "address": "0xea39d18f620dfdd9e5129618a0cc7e417fa12e1e",
+        "codeSha256": "f0e11fea0cda8fbb56bcb11e4b27bf5b8e6175255107fc8c6784f0296fbcda0c",
+        "sourceMatch": "unconfirmed"
+      },
+      "block": 103918666,
+      "blockHash": "0x5db12c9e2deacf1223a88079265da9804b788e0f59e422476351b137f0db05dc",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Unichain",
+      "anchor": "0x2c7118c4c88b9841fcf839074c26ae8f035f2921",
+      "scope": "USDC Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/unichain/usdc/roots.json",
+      "chainId": 130,
+      "explorer": "https://uniscan.xyz",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0x2f4eaf29dfeef4654bd091f7112926e108ef4ed0",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0x6784fc9e931d7d5b1075e665a4016c299ee6c31b",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0xaeb318360f27748acb200ce616e389a6c9409a07",
+          "controller": "0x2f4eaf29dfeef4654bd091f7112926e108ef4ed0",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "unconfirmed",
+      "implementation": {
+        "address": "0x3015606b09e6a2c8464cbe4fc225aa656656272c",
+        "codeSha256": "bfd03037242e9e81b04b1cec8d94be2510d01cc1ecb1f389234ce75ec30521d8",
+        "sourceMatch": "unconfirmed"
+      },
+      "block": 65219285,
+      "blockHash": "0x4a1c0d47f3c4a97cddeb5acf3ffa4605e4d2db451f85cd97b37ae2f009bc8ee1",
+      "observedAt": "2026-11-29T15:54:04+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Optimism",
+      "anchor": "0x2e44e174f7d53f0212823acc11c01a11d58c5bcb",
+      "scope": "USDC Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/optimism/usdc/roots.json",
+      "chainId": 10,
+      "explorer": "https://optimistic.etherscan.io",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0xd98be00b5d27fc98112bde293e487f8d4ca57d07",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0x3ffd6c073a4ba24a113b18c8f373569640916a45",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0x24d86da09c4dd64e50db7501b0f695d030f397af",
+          "controller": "0xd98be00b5d27fc98112bde293e487f8d4ca57d07",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "exact_match",
+      "implementation": {
+        "address": "0x4917850edb144b42e74ebb573e1f2dc6f9bfca9b",
+        "codeSha256": "67f8a890ce6d7a2a8282caf4d7f169f609a6322cfa86894fe0b311d8d0936028",
+        "sourceMatch": "exact_match"
+      },
+      "block": 160184434,
+      "blockHash": "0xa4c742bce739a4d1f3692ff2e31f9aec62c2e194586010cc7f8d73a117ad3be4",
+      "observedAt": "2026-11-29T15:54:05+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Arbitrum",
+      "anchor": "0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf",
+      "scope": "USDC Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/arbitrum/usdc/roots.json",
+      "chainId": 42161,
+      "explorer": "https://arbiscan.io",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0x3fb4d38ea7ec20d91917c09591490eeda38cf88a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0x78e6317dd6d43ddbda00dce32c2cbafc99361a9d",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0xd10b40ff1d92e2267d099da3509253d9da4d715e",
+          "controller": "0x3fb4d38ea7ec20d91917c09591490eeda38cf88a",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "exact_match",
+      "implementation": {
+        "address": "0x9398741a8481787ee064293e2da4ad795fa11b7a",
+        "codeSha256": "57430f7e5dea6cf9b82ff504584e253122b33a37ec3a1823d287eb6019b07f65",
+        "sourceMatch": "exact_match"
+      },
+      "block": 528596912,
+      "blockHash": "0xd017a1f135f77bf59fb98eea931ecf782ee85aee7472f0a7910873da91e14277",
+      "observedAt": "2026-11-29T15:54:06+00:00"
+    },
+    {
+      "slug": "compound-v3",
+      "chain": "Linea",
+      "anchor": "0x8d38a3d6b3c3b7d96d6536da7eef94a9d7dbc991",
+      "scope": "USDC Comet market",
+      "source": "https://github.com/compound-finance/comet/blob/f766f51583c23acc33b2a7824654ef2029a96804/deployments/linea/usdc/roots.json",
+      "chainId": 59144,
+      "explorer": "https://lineascan.build",
+      "roles": [
+        {
+          "label": "Market governor",
+          "controller": "0x4a900f81deda753bbbab12453b3775d5f26df6f3",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        },
+        {
+          "label": "Market pause guardian",
+          "controller": "0x5a1e5d7e09ca94506084a26304d53a138145bf52",
+          "kind": "Contract",
+          "threshold": 5,
+          "owners": 9
+        },
+        {
+          "label": "Market proxy admin owner",
+          "proxyAdmin": "0x4b5dee60531a72c1264319ec6a22678a4d0c8118",
+          "controller": "0x4a900f81deda753bbbab12453b3775d5f26df6f3",
+          "kind": "Contract",
+          "delaySeconds": 86400,
+          "delayGetter": "delay()"
+        }
+      ],
+      "anchorCodeSha256": "882d25cd6d729bac78ed7e63b0f05e2a476394850343864e2dab53a7ecc9812a",
+      "anchorSourceMatch": "exact_match",
+      "implementation": {
+        "address": "0x3aa1e360c07361afbdd8082b80eea096d1086a47",
+        "codeSha256": "a862feb450b6f7ee91faf913337a8707b152381a306161a0888434a3d05b9fec",
+        "sourceMatch": "unconfirmed"
+      },
+      "block": 32743022,
+      "blockHash": "0x2a4b0a4aaea5989b82dc2489949ca8851405574bb09177930c342d99764f7497",
+      "observedAt": "2026-11-29T15:54:01+00:00"
+    },
+    {
+      "slug": "lido",
+      "chain": "Ethereum",
+      "anchor": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+      "kernel": "0xb8ffc3cd6e7cf5a098a1c92f48009765b24088dc",
+      "acl": "0x9895f0f17cc1d1891b6f18ee0b483b6f221b37bb",
+      "scope": "stETH Aragon permissions",
+      "source": "https://docs.lido.fi/deployed-contracts/",
+      "chainId": 1,
+      "explorer": "https://eth.blockscout.com",
+      "roles": [
+        {
+          "label": "stETH pause permission manager",
+          "controller": "0x3e40d73eb977dc6a537af587d48316fee66e9c8c",
+          "kind": "Contract"
+        },
+        {
+          "label": "stETH resume permission manager",
+          "controller": "0x3e40d73eb977dc6a537af587d48316fee66e9c8c",
+          "kind": "Contract"
+        }
+      ],
+      "anchorCodeSha256": "a0c39c8f8658ba7d2f91e20e81ca0ecf754ded062ee08b4f24c82902d98c2865",
+      "anchorSourceMatch": "match",
+      "block": 26521939,
+      "blockHash": "0x03d5fba69ae82f9a97fe2f14c5ff186e80a5e223a1c1f98a2c3afb261a245266",
+      "observedAt": "2026-11-29T15:53:59+00:00"
+    }
+  ]
+}
