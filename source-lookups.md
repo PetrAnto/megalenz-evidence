@@ -1,7 +1,7 @@
 # MegaETH contract source checks
 
-Reader observation: 2026-12-08T17:56:04.859Z
-Checked: 2026-12-08T17:59:44.048Z
+Reader observation: 2026-12-09T20:18:39.282Z
+Checked: 2026-12-09T20:22:34.916Z
 
 The daily lookup checks Etherscan for contracts flagged by the reader. An exact runtime match requires the pinned compiler to reproduce the deployed bytes on chain 4326. Scores are maintained separately.
 
