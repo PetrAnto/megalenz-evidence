@@ -1,7 +1,7 @@
 # MegaETH contract source checks
 
-Reader observation: 2026-12-09T20:18:39.282Z
-Checked: 2026-12-09T20:22:34.916Z
+Reader observation: 2026-12-10T22:13:53.020Z
+Checked: 2026-12-10T22:16:30.111Z
 
 The daily lookup checks Etherscan for contracts flagged by the reader. An exact runtime match requires the pinned compiler to reproduce the deployed bytes on chain 4326. Scores are maintained separately.
 
@@ -15,7 +15,6 @@ The daily lookup checks Etherscan for contracts flagged by the reader. An exact 
 | prism | SelectiveTaxRouter | 0x19956ebe69659c78ad4ee500694287bc6f67c4da | no source returned | provider-reports-unverified |
 | prism | SelectiveTaxRouterPermit2 | 0x4c2c989f20794fa92d3082a3d49d9a430face555 | no source returned | provider-reports-unverified |
 | sectorone | LBPair implementation (clone target  live getLBPairImplementation()) | 0x3c510cbce8effad5dc9868647afd063688d85472 | no source returned | provider-reports-unverified |
-| world-markets | Exchange (indexer-attributed  custom upgradeable proxy) | 0x5e3ae52eba0f9740364bd5dd39738e1336086a8b | no source returned | provider-reports-unverified |
 | world-markets | Exchange implementation (active delegatecall target  slot 0x04) | 0x880932483a0095d232703134742d0ec0ef6a50c9 | no source returned | provider-reports-unverified |
 | world-markets | Exchange module (slot 0x01) | 0x47befa49e0418f0a5f0685f2ab6af6d16d5877fc | no source returned | provider-reports-unverified |
 | world-markets | Exchange module (slot 0x02) | 0x365d0b326baac1d38f1586d120239a458aa8a9c7 | no source returned | provider-reports-unverified |
