@@ -1,0 +1,18 @@
+{
+  "schema": "reader-observation-transport/v1",
+  "payloadSchema": "reader-observation/v1",
+  "payloadPath": "history/2026/12/11/20261211T230515.305Z.json",
+  "payloadSha256": "d9bbb956b3b80a31f10e436da9d8fe0fd0e32ebf09e633c2dc6045c80e5c554d",
+  "attemptId": "20261211T230515.305Z",
+  "attemptedAt": "2026-12-11T23:05:15.305Z",
+  "publishedAt": "2026-12-11T23:08:50.931Z",
+  "source": {
+    "repository": "PetrAnto/megalenz",
+    "ref": "refs/heads/main",
+    "commitSha": "417b47306e455427e208bde1861939b5a282e82c"
+  },
+  "publisher": {
+    "kind": "github-app-installation",
+    "appSlug": "megalenz-evidence-publisher"
+  }
+}
