@@ -2,14 +2,14 @@
   "schema": "reader-observation-transport/v1",
   "payloadSchema": "reader-observation/v1",
   "payloadPath": "latest.json",
-  "payloadSha256": "472b26fda389741587b49ab158d282aa138622930bbdf25ed4ab9a631a13e6ef",
-  "attemptId": "20261218T121802.079Z",
-  "attemptedAt": "2026-12-18T12:18:02.079Z",
-  "publishedAt": "2026-12-18T12:21:11.183Z",
+  "payloadSha256": "f5a810c4b5920aadc5d75ed7a2fd219e8a1950d36c9db809335af3f73a95443a",
+  "attemptId": "20261219T114410.091Z",
+  "attemptedAt": "2026-12-19T11:44:10.091Z",
+  "publishedAt": "2026-12-19T11:47:44.896Z",
   "source": {
     "repository": "PetrAnto/megalenz",
     "ref": "refs/heads/main",
-    "commitSha": "0a4ca06d12cc4a7d4f254057e009280a414dc8a8"
+    "commitSha": "db81681f22af8f003a97f95717a566ae8bd4d407"
   },
   "publisher": {
     "kind": "github-app-installation",
